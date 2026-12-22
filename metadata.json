@@ -1,0 +1,6 @@
+{
+  "name": "CivicChain — Blockchain-Based Secure Voting System",
+  "description": "A secure, privacy-preserving digital voting platform with SHA-256 blockchain ledger simulation, vote verification, admin election controls, and Solidity smart contract.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
